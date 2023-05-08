@@ -1,4 +1,4 @@
-### Konfigurasi Akun
+## Konfigurasi Akun
 
 Masukkan `Nomor Induk Mahasiswa (NIM)` sebagai Username.
 
@@ -27,7 +27,7 @@ Jika verifikasi berhasil, maka akan diarahkan ke laman Input Data `NISN`.
 
 Silahkan lengkapi form data tersebut, Jika dari kalian ada yang l`upa mengenai NISN (Nomor Induk Siswa Nasional) dan NPSN (Nomor Pokok Sekolah Nasional)`, berikut website untuk mencari NISN dan NPSN.
 
-## Mencari NISN menggunakan nama
+### Mencari NISN menggunakan nama
 
 https://nisn.data.kemdikbud.go.id/index.php/Cindex/formcaribynama
 
